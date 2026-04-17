@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>GDPR Cookie Popup</title>
+</head>
+<body>
+
+<h1>Мій GDPR Popup</h1>
+
+<div id="cookie-popup" style="position:fixed;bottom:0;width:100%;background:#222;color:#fff;padding:15px;">
+    <p>Ми використовуємо cookies для покращення роботи сайту.</p>
+    <button onclick="acceptAll()">Прийняти всі</button>
+    <button onclick="rejectAll()">Відхилити</button>
+    <button onclick="settings()">Налаштування</button>
+</div>
+
+<script>
+    function acceptAll(){
+        localStorage.setItem("cookies", "all");
+        document.getElementById("cookie-popup").style.display = "none";
+    }
+
+    function rejectAll(){
+        localStorage.setItem("cookies", "none");
+        document.getElementById("cookie-popup").style.display = "none";
+    }
+
+    function settings(){
+        alert("Тут будуть налаштування cookies");
+    }
+</script>
+
+</body>
+</html>
